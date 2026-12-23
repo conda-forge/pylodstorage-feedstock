@@ -1,13 +1,13 @@
 {% set name = "pylodstorage" %}
-{% set version = "0.19.6" %}
+{% set version = "0.19.8" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pylodstorage-{{ version }}.tar.gz
-  sha256: 33da901ba67012b5238d975c5de120b14fe5a261ed855137892ab046e46de5ea
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pylodstorage-{{ version }}.tar.gz
+  sha256: e1ab7021d66d7f162b6a1960587e46c14913da2f08f8149a0339622f47326b57
 
 build:
   entry_points:
