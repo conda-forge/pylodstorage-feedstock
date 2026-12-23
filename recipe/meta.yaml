@@ -1,5 +1,5 @@
 {% set name = "pylodstorage" %}
-{% set version = "0.19.9" %}
+{% set version = "0.19.10" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pylodstorage-{{ version }}.tar.gz
-  sha256: c0e0ce0620f1b0632c5a9b66b7f5eb18d1bf19e2e1230a35856ff18fc0b5a08f
+  sha256: cd919c2eba9a99d672029ff65edff1411403308a8e99653d61905e40b7265f57
 
 build:
   entry_points:
